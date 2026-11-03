@@ -6,7 +6,7 @@ What I work on:
 
 - **Software architecture** — designing systems that scale
 - **Team processes** — optimising how engineering teams ship
-- **Static analysis** — [vimeo/psalm](https://github.com/vimeo/psalm) contributor and [psalm-plugin-laravel](https://github.com/psalm/psalm-plugin-laravel) maintainer
+- **Static analysis** — [vimeo/psalm](https://github.com/vimeo/psalm) and [psalm-plugin-laravel](https://github.com/psalm/psalm-plugin-laravel) maintainer
 - **Security** — application security and AI safety
 - **AI automation** — business workflows and agentic systemsThank you.
 
