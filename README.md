@@ -8,6 +8,6 @@ What I work on:
 - **Team processes** — optimising how engineering teams ship
 - **Static analysis** — [vimeo/psalm](https://github.com/vimeo/psalm) and [psalm-plugin-laravel](https://github.com/psalm/psalm-plugin-laravel) maintainer
 - **Security** — application security and AI safety
-- **AI automation** — business workflows and agentic systemsThank you.
+- **AI automation** — business workflows and agentic systems
 
 ![unicorn](https://cdn.shopify.com/s/files/1/2297/6885/collections/plain_no_back_235x235@2x.png)
